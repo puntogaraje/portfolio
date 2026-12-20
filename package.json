@@ -1,0 +1,19 @@
+{
+  "name": "punto-garaje",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Punto Garaje: creative portfolio of Dorothy Mae D. Geraga",
+  "type": "module",
+  "scripts": {
+    "css": "tailwindcss -i src/input.css -o assets/css/site.css --minify",
+    "html": "node build.mjs",
+    "build": "npm run css && npm run html",
+    "preview": "npm run css && node build.mjs --preview",
+    "serve": "npx serve .",
+    "assets": "node scripts/import-assets.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5",
+    "tailwindcss": "3.4.17"
+  }
+}
